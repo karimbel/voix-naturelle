@@ -10,8 +10,7 @@ sur l'ordinateur : ni compte, ni clé API, ni connexion.
 
 ## Installer (Windows 10 et 11, 64 bits)
 
-Téléchargez `Voix-naturelle-0.3.0-windows-x64.zip` dans la page **Releases**, décompressez tout le dossier
-puis lancez `Voix naturelle.exe`. Rien d’autre à installer.
+Téléchargez l’installateur dans la page **Releases** et lancez-le. Rien d’autre à installer.
 
 ![Interface de Voix naturelle](assets/interface.png)
 

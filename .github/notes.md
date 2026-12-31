@@ -1,6 +1,6 @@
 Studio vocal pour Windows 10 et 11 (64 bits). Tout se passe sur votre PC : ni compte, ni connexion.
 
-**Installer** : téléchargez le fichier `.zip`, décompressez tout le dossier, puis lancez `Voix naturelle.exe`.
+**Installer** : téléchargez l’installateur ci-dessous (fichier `.exe`) et lancez-le.
 Windows peut afficher un avertissement au premier lancement, car l'application n'est pas signée :
 **Informations complémentaires → Exécuter quand même**.
 
