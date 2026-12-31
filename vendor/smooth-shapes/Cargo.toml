@@ -1,0 +1,12 @@
+# Module « shapes » de Smooth, repris sans modification.
+# Source : https://github.com/fursonek/smooth, dossier crates/shapes, commit 0b93af734ee2cc3ff02f89d10e24eb874bd22107
+[package]
+name = "smooth-shapes"
+version = "0.7.1"
+edition = "2021"
+authors = ["Smooth contributors"]
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }

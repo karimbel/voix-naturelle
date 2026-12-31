@@ -1,11 +1,28 @@
 [package]
 name = "voix-naturelle"
-version = "0.1.0"
+version = "0.3.0"
 edition = "2024"
+description = "Synthèse vocale naturelle, locale et hors ligne"
 
 [dependencies]
-eframe = "0.38"
+image = { version = "0.25", default-features = false, features = ["bmp", "jpeg", "png"] }
+eframe = { version = "0.38", features = ["persistence"] }
 rfd = "0.18"
-rodio = "0.23"
-serde_json = "1.0.158"
-sherpa-onnx = "2.0.4"
+rodio = { version = "0.23", default-features = false, features = ["playback"] }
+serde_json = "1"
+smooth-motion = { path = "vendor/smooth-motion" }
+smooth-shapes = { path = "vendor/smooth-shapes" }
+serde = { version = "1", features = ["derive"] }
+# DLL plutôt que statique : la version statique exige Visual Studio 2022.
+sherpa-onnx = { version = "=2.0.4", default-features = false, features = ["shared"] }
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle = "0.6"
+windows-sys = { version = "0.61", features = ["Win32_Graphics_Dwm"] }
+
+[profile.release]
+lto = "thin"
+strip = true
+
+[dev-dependencies]
+egui_kittest = { version = "0.38", features = ["eframe", "wgpu"] }
