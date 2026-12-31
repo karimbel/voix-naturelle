@@ -116,6 +116,7 @@ Des pistes possibles, sans ordre ni date.
 
 ### Voix et script
 
+- [ ] Utiliser sa propre voix dans l’application.
 - [ ] Donner un effet vocal et une vitesse différents à chaque personnage.
 - [ ] Faire agir `[appuyer]` et `[ton complice]` sur la voix, et plus seulement à l’écran.
 - [ ] Ajouter un dictionnaire de prononciation pour les noms propres, les sigles et les mots étrangers.
