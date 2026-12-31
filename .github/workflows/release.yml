@@ -25,5 +25,5 @@ jobs:
           if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress }
           & $iscc /Qp "/DVersion=$version" installation.iss
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          gh release create $env:TAG "target/installation/Voix-naturelle-$version-installation.exe" --verify-tag --title "Voix naturelle $version" --notes-file .github/notes.md
+          gh release create $env:TAG "target/installation/Voix-Naturelle-$version.exe" --verify-tag --title "Voix-Naturelle-$version" --notes-file .github/notes.md
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
