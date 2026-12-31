@@ -3,6 +3,12 @@
 Application Windows de synthèse vocale, écrite en Rust. La voix (modèle Supertonic 3) est calculée
 sur l'ordinateur : ni compte, ni clé API, ni connexion.
 
+
+
+https://github.com/user-attachments/assets/8830c00e-20e1-4541-a928-147be95c752e
+
+
+
 - 10 voix, 31 langues, vitesse de 0,7× à 1,6×, trois niveaux de qualité
 - le passage lu est surligné ; pause, phrase précédente ou suivante
 - ouverture de fichiers texte (bouton ou glisser-déposer), export WAV
