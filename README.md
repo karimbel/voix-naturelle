@@ -110,6 +110,37 @@ avec leur texte et leurs réglages. **Réécouter** relance la synthèse sans re
 ouvert. Le résultat peut varier légèrement. Pour garder une prise exacte, exportez-la en WAV.
 **Effacer l’historique** conserve les projets et les WAV exportés.
 
+## À faire : idées pour la suite
+
+Des pistes possibles, sans ordre ni date.
+
+### Voix et script
+
+- [ ] Donner un effet vocal et une vitesse différents à chaque personnage.
+- [ ] Faire agir `[appuyer]` et `[ton complice]` sur la voix, et plus seulement à l’écran.
+- [ ] Ajouter un dictionnaire de prononciation pour les noms propres, les sigles et les mots étrangers.
+- [ ] Changer de langue au milieu d’un script.
+
+### Fichiers et export
+
+- [ ] Exporter en MP3.
+- [ ] Exporter les sous-titres SRT calés sur la voix.
+- [ ] Exporter une piste par personnage pour le montage.
+- [ ] Ouvrir les fichiers Word, PDF et EPUB.
+- [ ] Convertir plusieurs textes à la suite.
+
+### Ambiances
+
+- [ ] Utiliser sa propre musique ou son propre fond sonore.
+- [ ] Changer d’ambiance en cours de script avec une balise.
+- [ ] Baisser automatiquement le fond quand la voix parle.
+
+### Application
+
+- [ ] Proposer l’interface en anglais.
+- [ ] Prévenir quand une nouvelle version est disponible.
+- [ ] Signer l’installateur pour éviter l’avertissement de Windows.
+
 ## Compiler
 
 ```powershell
