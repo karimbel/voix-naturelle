@@ -1,0 +1,26 @@
+# Un tag vX.Y.Z compile l'application pour Windows et publie la release.
+name: Release Windows
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compiler
+        shell: pwsh
+        run: ./package.ps1
+      - name: Publier
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          $zip = "Voix-naturelle-$($env:TAG.TrimStart('v'))-windows-x64.zip"
+          Compress-Archive -Path 'dist/Voix naturelle' -DestinationPath $zip
+          gh release create $env:TAG $zip --verify-tag --title "Voix naturelle $($env:TAG.TrimStart('v'))" --notes-file .github/notes.md
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

@@ -153,9 +153,7 @@ Les profils décrivent les personnages. Le moteur ne simule pas automatiquement 
 
 Le dossier `dist\Voix naturelle` obtenu est autonome et peut être copié tel quel sur un autre PC.
 
-Le modèle n'est pas versionné. S'il manque, extraire
-[sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models)
-dans `models/supertonic-3`.
+Le modèle vocal est dans `models/supertonic-3`. Pousser un tag `vX.Y.Z` compile et publie la release Windows.
 
 ## Ligne de commande
 
