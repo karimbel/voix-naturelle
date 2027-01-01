@@ -8,3 +8,5 @@ Windows peut afficher un avertissement au premier lancement, car l'application n
 - Timecodes, pauses et respirations écrits dans le script
 - Styles de narration, effets vocaux, ambiances, export WAV
 - Interface en verre dans le style de Smooth, accordée à votre papier peint
+
+[Code signing policy](https://github.com/karimbel/voix-naturelle/blob/main/CODE_SIGNING.md) · [Confidentialité](https://github.com/karimbel/voix-naturelle/blob/main/PRIVACY.md) · [Licence MIT du code original](https://github.com/karimbel/voix-naturelle/blob/main/LICENSE)

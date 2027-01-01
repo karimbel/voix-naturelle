@@ -164,7 +164,13 @@ Le modèle vocal est dans `models/supertonic-3`. Pousser un tag `vX.Y.Z` compile
 qui émettent du son. Ceux-ci demandent de copier `target\release\onnxruntime.dll` dans
 `target\release\deps`, sinon Windows charge sa propre version, trop ancienne.
 
+## Code signing policy
+
+Consultez la [politique de signature](CODE_SIGNING.md) et la [politique de confidentialité](PRIVACY.md).
+
 ## Licences
+
+Le code original de Voix naturelle est distribué sous [licence MIT](LICENSE). Cette licence ne s’étend pas au modèle vocal, aux dépendances ni au code tiers du dossier `vendor`. Leurs licences respectives continuent de s’appliquer.
 
 Le modèle est sous licence OpenRAIL-M (Supertone), qui autorise l'usage commercial mais interdit
 certains usages : la lire avant de distribuer l'application.

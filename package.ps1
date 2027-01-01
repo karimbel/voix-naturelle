@@ -12,4 +12,6 @@ foreach ($dll in 'onnxruntime.dll', 'onnxruntime_providers_shared.dll', 'sherpa-
 Copy-Item 'models\supertonic-3' "$dist\models" -Recurse -Force
 Copy-Item 'licences' $dist -Recurse -Force
 Copy-Item 'vendor\smooth-motion\LICENSE-MIT' "$dist\licences\Smooth.txt" -Force
+Copy-Item 'LICENSE' "$dist\licences\Voix-naturelle-MIT.txt" -Force
+Copy-Item 'PRIVACY.md','CODE_SIGNING.md' $dist -Force
 Write-Host "Prêt : $dist"
